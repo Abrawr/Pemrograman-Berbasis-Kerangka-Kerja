@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="800" height="420">
+  <defs>
+    <linearGradient id="g4" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#9a3412"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="420" fill="url(#g4)"/>
+  <path d="M480 340 L600 100 L640 100 L520 340 Z" fill="#f97316" fill-opacity="0.28"/>
+  <path d="M565 340 L685 100 L725 100 L605 340 Z" fill="#facc15" fill-opacity="0.22"/>
+  <rect x="64" y="88" width="118" height="32" rx="6" fill="#ea580c"/>
+  <text x="123" y="109" font-family="system-ui,sans-serif" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">OLAHRAGA</text>
+  <text x="64" y="180" font-family="system-ui,sans-serif" font-size="38" font-weight="800" fill="#ffffff">Nusantara Night Run</text>
+  <text x="64" y="222" font-family="system-ui,sans-serif" font-size="21" fill="#fed7aa">10K City Reflective Course • Malang</text>
+  <rect x="64" y="286" width="320" height="58" rx="10" fill="#111827" fill-opacity="0.72" stroke="#fdba74" stroke-opacity="0.45"/>
+  <text x="84" y="311" font-family="system-ui,sans-serif" font-size="14" fill="#fdba74">Simpang Balapan Boulevard</text>
+  <text x="84" y="333" font-family="system-ui,sans-serif" font-size="14" font-weight="700" fill="#ffffff">10 April 2027 • 19:00 WIB</text>
+</svg>

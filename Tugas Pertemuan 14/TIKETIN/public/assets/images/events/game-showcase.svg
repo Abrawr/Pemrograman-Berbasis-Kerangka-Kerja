@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="800" height="420">
+  <defs>
+    <linearGradient id="g6" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#134e4a"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="420" fill="url(#g6)"/>
+  <rect x="525" y="105" width="190" height="120" rx="28" fill="#14b8a6" fill-opacity="0.22" stroke="#5eead4" stroke-width="2"/>
+  <circle cx="580" cy="165" r="18" fill="#5eead4" fill-opacity="0.45"/>
+  <circle cx="660" cy="165" r="18" fill="#fbbf24" fill-opacity="0.45"/>
+  <rect x="64" y="88" width="112" height="32" rx="6" fill="#0d9488"/>
+  <text x="120" y="109" font-family="system-ui,sans-serif" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">SHOWCASE</text>
+  <text x="64" y="180" font-family="system-ui,sans-serif" font-size="37" font-weight="800" fill="#ffffff">Indie Game Showcase</text>
+  <text x="64" y="222" font-family="system-ui,sans-serif" font-size="21" fill="#ccfbf1">Playtest Booth &amp; Multiplayer Dev • Jakarta</text>
+  <rect x="64" y="286" width="320" height="58" rx="10" fill="#0f172a" fill-opacity="0.72" stroke="#5eead4" stroke-opacity="0.45"/>
+  <text x="84" y="311" font-family="system-ui,sans-serif" font-size="14" fill="#99f6e4">M Bloc Creative Space</text>
+  <text x="84" y="333" font-family="system-ui,sans-serif" font-size="14" font-weight="700" fill="#ffffff">18 Mei 2027 • 11:00 WIB</text>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="800" height="420">
+  <defs>
+    <linearGradient id="g2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1e1b4b"/>
+      <stop offset="100%" stop-color="#831843"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="420" fill="url(#g2)"/>
+  <path d="M0 320 Q200 245 400 310 T800 285 L800 420 L0 420 Z" fill="#f43f5e" fill-opacity="0.22"/>
+  <path d="M0 355 Q240 295 460 350 T800 330 L800 420 L0 420 Z" fill="#fbbf24" fill-opacity="0.16"/>
+  <circle cx="640" cy="145" r="95" fill="#fb7185" fill-opacity="0.26"/>
+  <rect x="64" y="88" width="102" height="32" rx="6" fill="#e11d48"/>
+  <text x="115" y="109" font-family="system-ui,sans-serif" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">KONSER</text>
+  <text x="64" y="180" font-family="system-ui,sans-serif" font-size="38" font-weight="800" fill="#ffffff">Senandung Pesisir</text>
+  <text x="64" y="222" font-family="system-ui,sans-serif" font-size="21" fill="#fecdd3">Two Stages by the Coast • Surabaya</text>
+  <rect x="64" y="286" width="320" height="58" rx="10" fill="#1e1b4b" fill-opacity="0.72" stroke="#fda4af" stroke-opacity="0.45"/>
+  <text x="84" y="311" font-family="system-ui,sans-serif" font-size="14" fill="#fda4af">Kenjeran Amphitheater Park</text>
+  <text x="84" y="333" font-family="system-ui,sans-serif" font-size="14" font-weight="700" fill="#ffffff">06 Maret 2027 • 18:30 WIB</text>
+</svg>

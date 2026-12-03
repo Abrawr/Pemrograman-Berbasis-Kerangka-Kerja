@@ -1,0 +1,125 @@
+:root {
+  --tkt-ink: #0f172a;
+  --tkt-muted: #475569;
+  --tkt-bg: #f8fafc;
+  --tkt-surface: #ffffff;
+  --tkt-border: #e2e8f0;
+  --tkt-brand: #1d4ed8;
+  --tkt-brand-dark: #1e40af;
+}
+
+::selection {
+  background: #bfdbfe;
+  color: #0f172a;
+}
+
+:focus-visible {
+  outline: 2px solid var(--tkt-brand);
+  outline-offset: 2px;
+}
+
+html {
+  scrollbar-color: #94a3b8 var(--tkt-bg);
+}
+
+body {
+  background-color: var(--tkt-bg);
+  color: var(--tkt-ink);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex: 1;
+}
+
+.tkt-navbar {
+  background-color: #0f172a;
+  border-bottom: 1px solid #1e293b;
+}
+
+.tkt-hero {
+  background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%);
+  color: #ffffff;
+  border-radius: 14px;
+}
+
+.tkt-card {
+  border: 1px solid var(--tkt-border);
+  border-radius: 12px;
+  background: var(--tkt-surface);
+  overflow: hidden;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.tkt-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 24px -12px rgba(15, 23, 42, 0.25);
+}
+
+.tkt-poster {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  display: block;
+  background: #0f172a;
+}
+
+.tkt-num {
+  font-variant-numeric: tabular-nums;
+}
+
+.tkt-code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.02em;
+}
+
+.tkt-ticket-sheet {
+  border: 1px solid #cbd5e1;
+  border-radius: 14px;
+  background: #ffffff;
+  overflow: hidden;
+}
+
+.tkt-ticket-stub {
+  background: #f8fafc;
+  border-left: 1px dashed #cbd5e1;
+}
+
+@media (max-width: 767.98px) {
+  .tkt-ticket-stub {
+    border-left: none;
+    border-top: 1px dashed #cbd5e1;
+  }
+}
+
+.tkt-kpi {
+  background: #ffffff;
+  border: 1px solid var(--tkt-border);
+  border-radius: 12px;
+  padding: 18px 20px;
+}
+
+.tkt-footer {
+  background: #ffffff;
+  border-top: 1px solid var(--tkt-border);
+  color: var(--tkt-muted);
+}
+
+@media print {
+  .tkt-no-print,
+  header,
+  footer {
+    display: none !important;
+  }
+  body {
+    background: #ffffff;
+  }
+  .tkt-ticket-sheet {
+    break-inside: avoid;
+    border: 1px solid #94a3b8;
+  }
+}

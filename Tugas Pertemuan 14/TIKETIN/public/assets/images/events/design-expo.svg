@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="800" height="420">
+  <defs>
+    <linearGradient id="g5" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#312e81"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="420" fill="url(#g5)"/>
+  <rect x="545" y="75" width="160" height="160" rx="22" fill="#818cf8" fill-opacity="0.22" stroke="#c7d2fe" stroke-width="2"/>
+  <circle cx="625" cy="155" r="46" fill="#f59e0b" fill-opacity="0.35"/>
+  <rect x="64" y="88" width="112" height="32" rx="6" fill="#4f46e5"/>
+  <text x="120" y="109" font-family="system-ui,sans-serif" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">FESTIVAL</text>
+  <text x="64" y="180" font-family="system-ui,sans-serif" font-size="38" font-weight="800" fill="#ffffff">Java Design Expo</text>
+  <text x="64" y="222" font-family="system-ui,sans-serif" font-size="21" fill="#e0e7ff">Design Systems &amp; UI Craft • Bandung</text>
+  <rect x="64" y="286" width="320" height="58" rx="10" fill="#0f172a" fill-opacity="0.72" stroke="#a5b4fc" stroke-opacity="0.45"/>
+  <text x="84" y="311" font-family="system-ui,sans-serif" font-size="14" fill="#c7d2fe">Sabuga Convention Hall</text>
+  <text x="84" y="333" font-family="system-ui,sans-serif" font-size="14" font-weight="700" fill="#ffffff">02 Mei 2027 • 10:00 WIB</text>
+</svg>
